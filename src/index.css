@@ -431,6 +431,10 @@ textarea {
   margin-bottom: 0.38rem;
 }
 
+.resume-page-content .resume-block-sectionTitle:not(:first-of-type) {
+  margin-top: 16px;
+}
+
 .resume-section-title {
   display: flex;
   align-items: center;
